@@ -1,0 +1,11 @@
+# API credentials
+datapro_apikey
+datapro_apikey.*
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
